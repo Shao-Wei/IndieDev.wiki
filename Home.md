@@ -8,6 +8,9 @@ A pending list of GDC talks are maintained in Evernote/IndieDev-README. Check fr
 - [[Marketing Overview]]
 - [[Indie Game Events]]
 
+### Workflow & Deployment ###
+- [[Better Development Process - DevOps]]
+
 ### Game Design ###
 
 - [[The Internal Struggle]]
