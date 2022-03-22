@@ -16,6 +16,7 @@ A pending list of GDC talks are maintained in Evernote/IndieDev-README. Check fr
 - [[Better Development Process - DevOps]]
 
 ### Game Design ###
+- [[Negative Space in Level Design]]
 - [[Environment Design]]
 - [[Writing Story with Unsaid Words]]
 - [[Story Telling Keypoints]]
