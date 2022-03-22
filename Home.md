@@ -1,6 +1,6 @@
 Welcome to the IndieDev wiki!
 
-Here I document personal notes on inspiring lectures & articles. Feel free to look around!
+Here I document personal notes on inspiring lectures & articles. Some of them are written in Chinese - feel free to look around anyways!
 
 A pending list of GDC talks are maintained in Evernote/IndieDev-README. Check frequently.
 
@@ -14,6 +14,7 @@ A pending list of GDC talks are maintained in Evernote/IndieDev-README. Check fr
 - [[Better Development Process - DevOps]]
 
 ### Game Design ###
+- [[Writing Story with Unsaid Words]]
 - [[Story Telling Keypoints]]
 - [[Dialogue System Guide]]
 - [[The Internal Struggle]]
