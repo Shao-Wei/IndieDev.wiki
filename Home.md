@@ -2,7 +2,7 @@ Welcome to the IndieDev wiki!
 
 Here I document personal notes on inspiring lectures & articles. Some of them are written in Chinese - feel free to look around anyways!
 
-A pending list of GDC talks are maintained in Evernote/IndieDev-README. Check frequently.
+*A pending list of GDC talks are maintained in Evernote/IndieDev-README. Check frequently.*
 
 ### Marketing ###
 - [[Community Building on Discord - Mike Rose]]
