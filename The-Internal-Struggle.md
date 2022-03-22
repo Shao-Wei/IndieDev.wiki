@@ -1,0 +1,5 @@
+- **Thoughts**
+    - As in game *Paper, Please*, the struggle between being honest and kind to others and the basic need of the family really add spice to the basic game play
+    - For *Extraction Plan*, it is a good idea to emphasize the struggle whether to record certain event or not. Make player worry about the negative impact if certain activity is filmed
+    - Try hard on risky hunting, rather than starving - though it is nearly impossible
+    - Think more on how to balance the struggle
