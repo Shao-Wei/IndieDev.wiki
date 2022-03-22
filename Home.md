@@ -12,5 +12,6 @@ A pending list of GDC talks are maintained in Evernote/IndieDev-README. Check fr
 - [[Better Development Process - DevOps]]
 
 ### Game Design ###
+- [[Story Telling Keypoints]]
 - [[Dialogue System Guide]]
 - [[The Internal Struggle]]
