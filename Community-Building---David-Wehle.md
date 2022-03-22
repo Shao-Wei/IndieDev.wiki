@@ -19,7 +19,7 @@
 	- English
 	- GIF
 	- (Twitter) Hashtag #madewithunity #screenshotsaterday #indiedevhour
-- Discord – see more below
+- Discord – [[see more detail | Community Building on Discord - Mike Rose]]
 	- Announcement – target 1000+ members
 	- Closed beta test
 	- Meta game
