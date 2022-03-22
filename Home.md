@@ -5,6 +5,7 @@ Here I document personal notes on inspiring lectures & articles. Feel free to lo
 A pending list of GDC talks are maintained in Evernote/IndieDev-README. Check frequently.
 
 ### Marketing ###
+- [[Community Building on Discord - Mike Rose]]
 - [[Community Building - David Wehle]]
 - [[Marketing Overview]]
 - [[Indie Game Events]]
