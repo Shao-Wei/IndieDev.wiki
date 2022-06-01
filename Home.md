@@ -17,6 +17,7 @@ Here I document personal notes on inspiring lectures & articles. Some of them ar
 - [[Better Development Process - DevOps]]
 
 ### Game Design ###
+- [[The Creativity Process behind GRIS]]
 - [[Cameras in Side Scrollers]]
 - [[Negative Space in Level Design]]
 - [[Environment Design]]
