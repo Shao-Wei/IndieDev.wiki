@@ -5,6 +5,7 @@ Here I document personal notes on inspiring lectures & articles. Some of them ar
 *A pending list of GDC talks are maintained in Evernote/IndieDev-README. Check frequently.*
 
 ### Marketing ###
+- [[GIF, Pulse, and Home]]
 - [[Community Building on Discord - Mike Rose]]
 - [[Community Building - David Wehle]]
 - [[Marketing Overview]]
