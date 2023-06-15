@@ -25,3 +25,4 @@ Here I document personal notes on inspiring lectures & articles. Some of them ar
 - [[Story Telling Keypoints]]
 - [[Dialogue System Guide]]
 - [[The Internal Struggle]]
+- [[Weaving 13 Prototypes into 1 Game: Lessons from Edith Finch]]
